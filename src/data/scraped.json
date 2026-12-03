@@ -369,39 +369,6 @@
       "firstSeen": "2026-11-26T00:08:23.551Z"
     },
     {
-      "address": "16245 Burton Road and Assessor Parcel Number 424-06-116",
-      "appNumber": "A-26-002",
-      "appType": "North Forty Specific Plan Amendment Application",
-      "description": "Consider a Request for Approval to Amend the North Forty Specific Plan to Allow for a Senior Living Facility to be Authorized as a Permitted Use in the Northern District on Properties Zoned North Forty Specific Plan:Housing Element Overlay Zone. APNs 424-06-115 and 424-06-116.",
-      "overview": "Residential addition/alteration project.",
-      "existingSF": null,
-      "proposedSF": null,
-      "sfNote": "",
-      "dateFiled": "2026-05-19",
-      "status": "Item went to Town Council on 10/20/2026. It was continued to a date uncertain. Item will be heard at the 12/1/2026 Town Council Meeting.",
-      "planner": "Jocelyn Shoopman",
-      "category": "Addition",
-      "scope": "General",
-      "zoning": "North Forty Specific Plan:Housing Element Overlay Zone",
-      "apn": "",
-      "pageUrl": "https://www.losgatosca.gov/2370/B",
-      "docs": [
-        {
-          "name": "Letter of Justification - 16245 Burton Road and APN 424-06-116 (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/45954/Letter-of-Justification---16245-Burton-Road-and-APN-424-06-116-PDF"
-        },
-        {
-          "name": "Project Description - 16245 Burton Road and APN 424-06-116 (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/45955/Project-Description---16245-Burton-Road-and-APN-424-06-116-PDF"
-        },
-        {
-          "name": "Property Photos - 16245 Burton Road and APN 424-06-116 (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/47246/Property-Photos---16245-Burton-Road-and-APN-424-06-116-PDF"
-        }
-      ],
-      "firstSeen": "2026-11-26T00:08:23.551Z"
-    },
-    {
       "address": "130 Calle Marguerita",
       "appNumber": "MR-26-010",
       "appType": "Minor Residential Application,",
@@ -2979,12 +2946,16 @@
       "pageUrl": "https://www.losgatosca.gov/2393/W",
       "docs": [
         {
-          "name": "Development Plans - 54 Whitney Ave (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/48001/Development-Plans---54-Whitney-Ave-PDF"
+          "name": "Draft Arborist Report - 54 Whitney Ave (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48194/Draft-Arborist-Report---54-Whitney-Ave-PDF"
         },
         {
           "name": "Photographs - 54 Whitney Ave (PDF)",
           "url": "https://www.losgatosca.gov/DocumentCenter/View/48002/Photographs---54-Whitney-Ave-PDF"
+        },
+        {
+          "name": "Revised Development Plans - 54 Whitney Ave (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48001/Revised-Development-Plans---54-Whitney-Ave-PDF"
         }
       ],
       "firstSeen": "2026-11-26T00:08:23.551Z"
@@ -3018,6 +2989,6 @@
     "Y",
     "Z"
   ],
-  "scrapedAt": "2026-12-02T13:45:09.734Z",
+  "scrapedAt": "2026-12-03T18:00:02.803Z",
   "errors": []
 }
