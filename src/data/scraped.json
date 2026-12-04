@@ -2329,7 +2329,11 @@
         },
         {
           "name": "Applicants Draft Noise Study - 101 S. Santa Cruz Ave (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/47255/Applicants-Draft-Noise-Study---101-S-Santa-Cruz-Ave-PDF"
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48254/Applicants-Draft-Noise-Study---101-S-Santa-Cruz-Ave-PDF"
+        },
+        {
+          "name": "Applicants Environmental Noise Analysis Memo- 101 S. Santa Cruz Ave (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48253/Applicants-Environmental-Noise-Analysis-Memo--101-S-Santa-Cruz-Ave-PDF"
         },
         {
           "name": "Commerical Design Guidelines Response Letter - 101 S. Santa Cruz Ave (PDF)",
@@ -2896,6 +2900,6 @@
     "Y",
     "Z"
   ],
-  "scrapedAt": "2026-12-04T10:11:27.385Z",
+  "scrapedAt": "2026-12-04T20:40:04.565Z",
   "errors": []
 }
