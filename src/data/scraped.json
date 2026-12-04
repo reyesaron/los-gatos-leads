@@ -876,99 +876,6 @@
       "firstSeen": "2026-11-26T00:08:23.551Z"
     },
     {
-      "address": "16769 Farley Road",
-      "appNumber": "U-24-010",
-      "appType": "Conditional Use Permit Application",
-      "description": "Consider a Request for Approval for Modification of an Existing Conditional Use Permit for Expanded Hours of Operation in an Institution for Religious Observance (West Valley Muslim Association) on Property Zoned R-1:8.   APN 424-21-062.  Categorically Exempt Pursuant to CEQA Guidelines Section 15301: Existing Facilities.",
-      "overview": "Commercial conditional use permit — minimal construction scope.",
-      "existingSF": null,
-      "proposedSF": null,
-      "sfNote": "",
-      "dateFiled": "2024-09-03",
-      "status": "Appeals were received on June 1, 2026. This item went to Town Council on 6/16/2026 and a request to continue to a date certain of 8/18/2026 was granted. Town Council has continued this item to a date uncertain. This item is scheduled for the Town Council Special Meeting of 12/2/2026.",
-      "planner": "Jocelyn Shoopman",
-      "category": "Addition",
-      "scope": "Commercial CUP",
-      "zoning": "R-1:8",
-      "apn": "424-21-062",
-      "pageUrl": "https://www.losgatosca.gov/2386/F",
-      "docs": [
-        {
-          "name": "Additional Educational Background - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/39578/Additional-Educational-Background---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "Appeal 1 - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/46166/Appeal-1---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "Appeal 2 - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/46167/Appeal-2---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "March 25, 2026, Planning Commission Verbatim Minutes",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/46893/March-25-2026-Planning-Commission-Verbatim-Minutes"
-        },
-        {
-          "name": "March 31, 2026, Planning Commission Verbatim Minutes",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/46894/March-31-2026-Planning-Commission-Verbatim-Minutes"
-        },
-        {
-          "name": "April 22, 2026, Planning Commission Verbatim Minutes",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/46895/April-22-2026-Planning-Commission-Verbatim-Minutes"
-        },
-        {
-          "name": "May 13, 2026, Planning Commission Verbatim Minutes",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/46896/May-13-2026-Planning-Commission-Verbatim-Minutes"
-        },
-        {
-          "name": "May 21, 2026, Planning Commission Verbatim Minutes",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/46897/May-21-2026-Planning-Commission-Verbatim-Minutes"
-        },
-        {
-          "name": "Neighborhood Outreach - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/42587/Neighborhood-Outreach---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "Noise Analysis - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/42588/Noise-Analysis---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "Response to Planning Staff Technical Review Comments - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/42589/Response-to-Planning-Staff-Technical-Review-Comments---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "Revised Letter of Justification - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/39579/Revised-Letter-of-Justification---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "Site Map - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/39577/Site-Map---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "Santa Clara County Fire Email Regarding Occupancy, July 2026 - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/47123/Santa-Clara-County-Fire-Email-Regarding-Occupancy-July-2026---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "Santa Clara County Fire Email Regarding Occupancy, March 2025 - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/47124/Santa-Clara-County-Fire-Email-Regarding-Occupancy-March-2025---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "Additional Information from Appellant 2 - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/46907/Additional-Information-from-Appellant-2---16769-Farley-Rd-PDF"
-        },
-        {
-          "name": "Santa Clara County Fire Email Regarding Current Occupancy Load - 16769 Farley Road (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/47204/Santa-Clara-County-Fire-Email-Regarding-Current-Occupancy-Load---16769-Farley-Road-PDF"
-        },
-        {
-          "name": "Approved Architectural Egress Analysis - 16769 Farley Rd. (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/47990/Approved-Architectural-Egress-Analysis---16769-Farley-Rd-PDF"
-        }
-      ],
-      "firstSeen": "2026-11-26T00:08:23.551Z"
-    },
-    {
       "address": "20101 Foster Road",
       "appNumber": "S-25-011",
       "appType": "Architecture and Site Application",
@@ -2989,6 +2896,6 @@
     "Y",
     "Z"
   ],
-  "scrapedAt": "2026-12-03T18:00:02.803Z",
+  "scrapedAt": "2026-12-04T10:11:27.385Z",
   "errors": []
 }
