@@ -8,6 +8,7 @@ import AuthScreen from "@/components/AuthScreen";
 import ProfileMenu from "@/components/ProfileMenu";
 import AdminUsers from "@/components/AdminUsers";
 import AuditLogView from "@/components/AuditLogView";
+import WebsiteLeadsView from "@/components/WebsiteLeadsView";
 import IdleTimeout from "@/components/IdleTimeout";
 import { MobileLeadView } from "@/components/MobileRecordView";
 
@@ -429,6 +430,7 @@ export default function App({ projects: PROJECTS, scrapedAt }) {
             {[
               {id:"addLead",label:"+ Add Lead",color:RED},
               {id:"archived",label:`Archived (${archiveCount})`,color:MUTED},
+              {id:"website",label:"Website Leads",color:MUTED},
               {label:"Export CSV",color:MUTED,action:()=>{exportCSV(filtered,crmData,getLeadId);setShowMoreMenu(false)}},
               {id:"admin",label:"Admin Users",color:MUTED},
               {id:"auditLog",label:"Audit Log",color:MUTED},
@@ -500,6 +502,7 @@ export default function App({ projects: PROJECTS, scrapedAt }) {
                 {id:"architects",label:"Architects"},
                 {id:"designers",label:"Designers"},
                 {id:"realtors",label:"Realtors"},
+                {id:"website",label:"Website"},
                 {id:"activity",label:`Activity${activityFeed.length>0?` (${activityFeed.length})`:""}`},
                 {id:"addLead",label:"+ Add Lead"},
                 {id:"archived",label:`Archived${archiveCount>0?` (${archiveCount})`:""}`},
@@ -672,6 +675,9 @@ export default function App({ projects: PROJECTS, scrapedAt }) {
       {view === "architects" && <ContactsView role="Architect" apiPath="/api/architects" crmData={crmData} scored={scored} currentUser={currentUser} />}
       {view === "designers" && <ContactsView role="Designer" apiPath="/api/designers" crmData={crmData} scored={scored} currentUser={currentUser} />}
       {view === "realtors" && <ContactsView role="Realtor" apiPath="/api/realtors" crmData={crmData} scored={scored} currentUser={currentUser} />}
+
+      {/* WEBSITE LEADS (apexdesign.build contact form, via ADF push) */}
+      {view === "website" && <WebsiteLeadsView currentUser={currentUser} />}
 
       {/* ADD LEAD FORM */}
       {view === "addLead" && <AddLeadForm onAdd={(lead) => { setManualLeads(prev => [...prev, lead]); setView("leads"); }} />}
