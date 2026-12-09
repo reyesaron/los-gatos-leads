@@ -201,6 +201,10 @@ export default function App({ projects: PROJECTS, scrapedAt }) {
   const [currentUser, setCurrentUser] = useState(null);
   const [loggedOut, setLoggedOut] = useState(false);
   const [view, setView] = useState("leads");
+  // Deep link used by alert emails: /?view=website
+  useEffect(() => {
+    try { if (new URLSearchParams(window.location.search).get("view") === "website") setView("website"); } catch {}
+  }, []);
   const [mobileActionLead, setMobileActionLead] = useState(null);
   const [isMobile, setIsMobile] = useState(false);
 

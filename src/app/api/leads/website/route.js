@@ -1,6 +1,7 @@
 import { validateApiKey } from "@/lib/api-keys";
 import { parseAdf } from "@/lib/adf";
-import { upsertWebsiteLead, initWebsiteLeadsTable } from "@/lib/website-leads-db";
+import { upsertWebsiteLead, initWebsiteLeadsTable, markAlertSent } from "@/lib/website-leads-db";
+import { maybeSendNewLeadAlert } from "@/lib/alerts";
 import { isEncryptionConfigured } from "@/lib/crypto";
 import { logAudit } from "@/lib/audit";
 import { getClientIP } from "@/lib/auth";
@@ -53,13 +54,28 @@ export async function POST(request) {
   try {
     await initWebsiteLeadsTable();
     const res = await upsertWebsiteLead(lead);
+
+    // Alert the team on a genuinely new lead (never on a retry/duplicate). The
+    // lead is already stored — an email failure must not fail the ingest.
+    let alertNote = "alert=n/a";
+    if (res.created) {
+      try {
+        const a = await maybeSendNewLeadAlert({ ...lead, id: res.id });
+        if (a.sent) { await markAlertSent(res.id); alertNote = `alert=sent(${a.to.length})`; }
+        else alertNote = `alert=skipped(${a.skipped})`;
+      } catch (e) {
+        alertNote = "alert=FAILED";
+        await logAudit({ action: "website_alert_failed", ip, targetType: "website_lead", targetId: lead.adfId, details: String(e.message).slice(0, 200), userAgent });
+      }
+    }
+
     // Audit WITHOUT PII: only the lead id, project type, and the not-a-fit flag.
     await logAudit({
       action: "website_lead_received",
       ip,
       targetType: "website_lead",
       targetId: lead.adfId,
-      details: `project=${lead.projectType || "?"} notAFit=${lead.notAFit} dup=${!res.created}`,
+      details: `project=${lead.projectType || "?"} notAFit=${lead.notAFit} dup=${!res.created} ${alertNote}`,
       userAgent,
     });
     return json({ ok: true, id: res.id, duplicate: !res.created }, 200);

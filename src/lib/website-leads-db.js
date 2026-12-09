@@ -1,6 +1,6 @@
 import { neon } from "@neondatabase/serverless";
 import crypto from "crypto";
-import { encryptField, decryptField } from "./crypto";
+import { encryptField, decryptField } from "./crypto.js";
 
 // Website leads live in their own Neon table, fully separate from the permit/
 // scrape leads (which stay in blob storage). Contact methods and the message
@@ -34,6 +34,9 @@ export async function initWebsiteLeadsTable() {
     updated_at timestamptz NOT NULL DEFAULT now()
   )`;
   await sql`CREATE INDEX IF NOT EXISTS idx_wl_received ON website_leads (received_at DESC)`;
+  // Alert bookkeeping (added after the table first shipped; idempotent)
+  await sql`ALTER TABLE website_leads ADD COLUMN IF NOT EXISTS alert_sent_at timestamptz`;
+  await sql`ALTER TABLE website_leads ADD COLUMN IF NOT EXISTS reminder_sent_at timestamptz`;
 }
 
 // Idempotent on the ADF id (the website retries on timeout). An id of "unsaved"
@@ -100,6 +103,8 @@ function hydrate(r) {
     sourceUrl: r.source_url,
     status: r.status,
     assignedTo: r.assigned_to,
+    alertSentAt: r.alert_sent_at,
+    reminderSentAt: r.reminder_sent_at,
   };
 }
 
@@ -123,4 +128,26 @@ export async function updateWebsiteLead(id, fields) {
   } else {
     await sql`UPDATE website_leads SET assigned_to = ${allowed.assigned_to}, updated_at = now() WHERE id = ${id}`;
   }
+}
+
+// --- Alert bookkeeping ---
+
+export async function markAlertSent(id) {
+  await db()`UPDATE website_leads SET alert_sent_at = now() WHERE id = ${id}`;
+}
+
+// "Untouched" = still status 'new' and unassigned. Not-a-fit leads are excluded
+// (they aren't worked as sales leads). Each lead is reminded at most once.
+export async function findUntouchedLeads(hours) {
+  const rows = await db()`SELECT * FROM website_leads
+    WHERE status = 'new' AND assigned_to IS NULL AND not_a_fit = false
+      AND reminder_sent_at IS NULL
+      AND received_at < now() - make_interval(hours => ${hours})
+    ORDER BY received_at`;
+  return rows.map(hydrate);
+}
+
+export async function markRemindersSent(ids) {
+  if (!ids.length) return;
+  await db()`UPDATE website_leads SET reminder_sent_at = now() WHERE id = ANY(${ids}::text[])`;
 }

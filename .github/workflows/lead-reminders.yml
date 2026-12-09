@@ -1,0 +1,20 @@
+name: Untouched-lead reminders
+
+# Hourly nudge: asks the CRM to email a digest of website leads still untouched
+# after the configured window (default 24h). The CRM decides whether anything
+# is due; this job only rings the bell. Toggle lives in the CRM's Alerts panel.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger reminder check
+        run: |
+          curl --silent --show-error --fail-with-body \
+            -X POST \
+            -H "Authorization: Bearer ${{ secrets.ALERTS_CRON_SECRET }}" \
+            https://los-gatos-leads.vercel.app/api/leads/website/reminders

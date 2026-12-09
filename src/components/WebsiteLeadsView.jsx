@@ -67,7 +67,7 @@ export default function WebsiteLeadsView({ currentUser }) {
 
   return (
     <div style={{ maxWidth: 820, margin: "0 auto", padding: "14px 20px 40px" }}>
-      {isAdmin && <ApiKeyPanel />}
+      {isAdmin && <><ApiKeyPanel /><AlertsPanel /></>}
 
       <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12, flexWrap: "wrap" }}>
         <div style={{ fontSize: 15, fontWeight: 700, color: TEXT, flex: 1 }}>Website Leads <span style={{ color: MUTED, fontWeight: 400, fontSize: 12 }}>· apexdesign.build contact form</span></div>
@@ -217,6 +217,96 @@ function ApiKeyPanel() {
           <button onClick={rotate} disabled={busy} style={{ ...btn(RED), marginTop: 10, padding: "7px 14px", fontSize: 12 }}>
             {busy ? "Generating..." : keys.some((k) => k.active) ? "Generate New Key (rotate)" : "Generate Key"}
           </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+// Admin-only: email alerts for new website leads + the untouched-lead reminder.
+function AlertsPanel() {
+  const [open, setOpen] = useState(false);
+  const [s, setS] = useState(null);
+  const [sender, setSender] = useState(null);
+  const [effective, setEffective] = useState([]);
+  const [recipText, setRecipText] = useState("");
+  const [hours, setHours] = useState(24);
+  const [msg, setMsg] = useState("");
+  const [busy, setBusy] = useState(false);
+
+  const apply = (d) => {
+    if (!d.settings) { setMsg(d.error || "Could not load alert settings"); return; }
+    setS(d.settings); setEffective(d.effectiveRecipients || []);
+    if (d.sender) setSender(d.sender);
+    setRecipText((d.settings.recipients || []).join("\n"));
+    setHours(d.settings.reminderHours || 24);
+  };
+  const load = () => fetch(`/api/leads/website/alerts?_t=${Date.now()}`).then((r) => r.json()).then(apply).catch(() => setMsg("Could not load alert settings"));
+  useEffect(() => { if (open) load(); }, [open]);
+
+  const parseRecipients = () => recipText.split(/[\n,;]+/).map((x) => x.trim()).filter(Boolean);
+
+  const save = async (patch) => {
+    setBusy(true); setMsg("");
+    try {
+      const r = await fetch("/api/leads/website/alerts", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "save", settings: { ...(patch || {}), recipients: parseRecipients(), reminderHours: Number(hours) || 24 } }) });
+      const d = await r.json(); apply(d); if (d.ok) setMsg("Saved.");
+    } finally { setBusy(false); }
+  };
+
+  const test = async () => {
+    setBusy(true); setMsg("Sending test…");
+    try {
+      const r = await fetch("/api/leads/website/alerts", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ action: "test" }) });
+      const d = await r.json();
+      setMsg(d.ok ? `Test alert sent to ${d.to.join(", ")}` : (d.error || "Test failed"));
+    } finally { setBusy(false); }
+  };
+
+  const Toggle = ({ on, onChange, label, sub }) => (
+    <label style={{ display: "flex", alignItems: "center", gap: 10, cursor: "pointer", padding: "6px 0" }}>
+      <span onClick={(e) => { e.preventDefault(); onChange(!on); }} style={{ width: 36, height: 20, borderRadius: 10, background: on ? GREEN : DIM, position: "relative", flexShrink: 0, transition: "background .15s" }}>
+        <span style={{ position: "absolute", top: 2, left: on ? 18 : 2, width: 16, height: 16, borderRadius: 8, background: "#fff", transition: "left .15s" }} />
+      </span>
+      <span style={{ fontSize: 13, color: on ? TEXT : MUTED, fontWeight: 600 }}>{label}</span>
+      {sub && <span style={{ fontSize: 11, color: DIM }}>{sub}</span>}
+    </label>
+  );
+
+  return (
+    <div style={{ background: CARD, borderRadius: 6, border: `1px solid ${BORDER}`, marginBottom: 16 }}>
+      <button onClick={() => setOpen((o) => !o)} style={{ width: "100%", textAlign: "left", background: "transparent", border: "none", color: MUTED, padding: "10px 14px", fontSize: 11, fontWeight: 700, letterSpacing: "0.05em", textTransform: "uppercase", cursor: "pointer" }}>
+        {open ? "▾" : "▸"} Lead Alerts {s && <span style={{ ...badge(s.enabled ? "#052e16" : "#1c1c1c", s.enabled ? GREEN : DIM), marginLeft: 8 }}>{s.enabled ? "On" : "Off"}</span>} <span style={{ color: DIM, fontWeight: 400, textTransform: "none", letterSpacing: 0 }}>(admin)</span>
+      </button>
+
+      {open && (
+        <div style={{ padding: "0 14px 14px" }}>
+          {!s ? <div style={{ fontSize: 12, color: MUTED }}>{msg || "Loading…"}</div> : (
+            <>
+              <Toggle on={s.enabled} onChange={(v) => save({ enabled: v })} label="Email the team when a new website lead arrives" />
+              <Toggle on={s.reminderEnabled} onChange={(v) => save({ reminderEnabled: v })} label="Remind again if a lead is still untouched" sub={s.enabled ? "" : "(needs alerts on)"} />
+              <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12, color: MUTED, padding: "2px 0 4px 46px" }}>
+                Untouched threshold: <input type="number" min={1} max={168} value={hours} onChange={(e) => setHours(e.target.value)} style={{ ...sel, width: 64, textAlign: "center" }} /> hours
+                {Number(hours) !== (s.reminderHours || 24) && <span style={{ color: AMBER }}>— click Save to apply</span>}
+              </div>
+
+              <div style={{ fontSize: 11, color: MUTED, margin: "10px 0 4px" }}>
+                Recipients — one per line. <span style={{ color: DIM }}>Leave empty to alert every approved CRM user.</span>
+              </div>
+              <textarea value={recipText} onChange={(e) => setRecipText(e.target.value)} rows={3} placeholder={effective.join("\n") || "name@apexdesign.build"} style={{ ...sel, width: "100%", resize: "vertical", fontFamily: "inherit" }} />
+              <div style={{ fontSize: 11, color: DIM, marginTop: 4 }}>Currently alerting: {effective.length ? effective.join(", ") : "nobody"}</div>
+
+              <div style={{ fontSize: 11, color: MUTED, marginTop: 10 }}>
+                Sending as <code style={{ color: TEXT }}>{sender?.from || "—"}</code> via {sender?.host || "?"} ({sender?.via}){sender && !sender.configured && <span style={{ color: AMBER }}> — not configured</span>}
+              </div>
+
+              <div style={{ display: "flex", gap: 8, alignItems: "center", marginTop: 12, flexWrap: "wrap" }}>
+                <button onClick={() => save()} disabled={busy} style={{ ...btn(RED), padding: "7px 14px", fontSize: 12 }}>Save</button>
+                <button onClick={test} disabled={busy || !sender?.configured} style={{ ...btn(), padding: "7px 14px", fontSize: 12 }}>Send test alert</button>
+                {msg && <span style={{ fontSize: 12, color: /sent|Saved/.test(msg) ? GREEN : AMBER }}>{msg}</span>}
+              </div>
+            </>
+          )}
         </div>
       )}
     </div>
