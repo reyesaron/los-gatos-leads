@@ -14,7 +14,7 @@ const AMBER = "#fbbf24";
 
 const STATUSES = ["new", "contacted", "qualified", "proposal", "won", "lost", "not a fit"];
 const CLOSED = new Set(["won", "lost", "not a fit"]);
-const TEAM = ["Aron", "Daniel", "Joseph"];
+import { TEAM, defaultAuthor } from "@/lib/team";
 
 const sel = { padding: "5px 8px", borderRadius: 4, border: `1px solid ${BORDER}`, background: BG, color: TEXT, fontSize: 12 };
 const btn = (color = MUTED) => ({ padding: "5px 10px", borderRadius: 4, border: `1px solid ${BORDER}`, background: BG, color, fontSize: 11, fontWeight: 600, cursor: "pointer" });

@@ -13,7 +13,7 @@ const DIM = "#404040";
 
 const INTERACTION_TYPES = ["Call", "Meeting", "Coffee", "Lunch/Dinner", "Email", "Text", "Referral", "Note"];
 const TYPE_COLORS = { Call: "#60a5fa", Meeting: "#4ade80", Coffee: "#fbbf24", "Lunch/Dinner": "#fb923c", Email: "#a78bfa", Text: "#94a3b8", Referral: RED, Note: MUTED };
-const TEAM = ["Daniel", "Aron", "Joseph"];
+import { TEAM, defaultAuthor } from "@/lib/team";
 const RELATIONSHIP_STATUSES = ["New", "Reached Out", "Connected", "Active Referrer", "Inactive"];
 const REL_COLORS = { New: MUTED, "Reached Out": "#60a5fa", Connected: "#4ade80", "Active Referrer": RED, Inactive: DIM };
 
@@ -35,7 +35,7 @@ export default function MobileContactActions({ contact, apiPath, onUpdate, onClo
   const [tab, setTab] = useState("info");
   const [noteText, setNoteText] = useState("");
   const [noteType, setNoteType] = useState("Call");
-  const [noteAuthor, setNoteAuthor] = useState(currentUser?.name || TEAM[0]);
+  const [noteAuthor, setNoteAuthor] = useState(defaultAuthor(currentUser));
   const [saving, setSaving] = useState(false);
   const [sheetHeight, setSheetHeight] = useState(SNAP_HALF);
   const [flashField, setFlashField] = useState(null);

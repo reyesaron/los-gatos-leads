@@ -22,14 +22,14 @@ const ROLE_CONFIG = {
 };
 
 const INTERACTION_TYPES = ["Call", "Meeting", "Lunch", "Email", "Text", "Referral", "Note"];
-const TEAM = ["Daniel", "Aron", "Joseph"];
+import { TEAM, defaultAuthor } from "@/lib/team";
 const RELATIONSHIP_STATUSES = ["New", "Reached Out", "Connected", "Active Referrer", "Inactive"];
 const REL_COLORS = { New: MUTED, "Reached Out": "#60a5fa", Connected: "#4ade80", "Active Referrer": "#dc2626", Inactive: "#404040" };
 
 function InteractionLog({ contact, apiPath, onUpdate }) {
   const [noteText, setNoteText] = useState("");
   const [noteType, setNoteType] = useState("Call");
-  const [noteAuthor, setNoteAuthor] = useState(TEAM[0]);
+  const [noteAuthor, setNoteAuthor] = useState(defaultAuthor(currentUser));
   const [saving, setSaving] = useState(false);
 
   const addInteraction = async () => {

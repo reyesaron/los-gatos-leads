@@ -10,7 +10,7 @@ const TEXT = "#e5e5e5";
 const MUTED = "#737373";
 const DIM = "#404040";
 
-const TEAM = ["Daniel", "Aron", "Joseph"];
+import { TEAM, defaultAuthor } from "@/lib/team";
 const STATUSES = ["New", "Contacted", "Meeting Set", "Proposal Sent", "Won", "Lost", "Archived"];
 const INTERACTION_TYPES = ["Call", "Meeting", "Coffee", "Lunch/Dinner", "Email", "Text", "Note"];
 const TYPE_COLORS = { Call: "#60a5fa", Meeting: "#4ade80", Coffee: "#fbbf24", "Lunch/Dinner": "#fb923c", Email: "#a78bfa", Text: "#94a3b8", Note: "#737373" };
@@ -34,12 +34,12 @@ const STATUS_COLORS = {
 
 const iS = { padding: "6px 10px", borderRadius: 5, border: `1px solid ${BORDER}`, background: "#111", color: TEXT, fontSize: 12, outline: "none" };
 
-export default function CRMPanel({ leadId, onUpdate, leadAddress, leadScope }) {
+export default function CRMPanel({ leadId, onUpdate, leadAddress, leadScope, currentUser }) {
   const [lead, setLead] = useState(null);
   const [notes, setNotes] = useState([]);
   const [loading, setLoading] = useState(true);
   const [noteText, setNoteText] = useState("");
-  const [noteAuthor, setNoteAuthor] = useState(TEAM[0]);
+  const [noteAuthor, setNoteAuthor] = useState(defaultAuthor(currentUser));
   const [noteType, setNoteType] = useState("Note");
   const [noteDate, setNoteDate] = useState(new Date().toISOString().split("T")[0]);
   const [saving, setSaving] = useState(false);

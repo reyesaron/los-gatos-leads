@@ -58,11 +58,11 @@ function SoonBadge(){return<span style={{display:"inline-flex",alignItems:"cente
 
 const FORM_CITIES = ["Los Gatos", "Saratoga", "San Jose", "Sunnyvale", "Cupertino", "Mountain View", "Woodside", "Atherton", "Los Altos", "Los Altos Hills", "Palo Alto", "Milpitas", "Morgan Hill", "Campbell", "Other"];
 const FORM_CATEGORIES = ["New Construction", "Addition", "Subdivision"];
-const FORM_TEAM = ["Daniel", "Aron", "Joseph"];
+import { TEAM as FORM_TEAM } from "@/lib/team";
 
 function AddLeadForm({ onAdd }) {
   const [saving, setSaving] = useState(false);
-  const [form, setForm] = useState({ address: "", city: "San Jose", neighborhood: "", category: "New Construction", scope: "Custom Home", description: "", zoning: "", apn: "", dateFiled: new Date().toISOString().split("T")[0], planner: "", appType: "", existingSF: "", proposedSF: "", addedBy: FORM_TEAM[0] });
+  const [form, setForm] = useState({ address: "", city: "San Jose", neighborhood: "", category: "New Construction", scope: "Custom Home", description: "", zoning: "", apn: "", dateFiled: new Date().toISOString().split("T")[0], planner: "", appType: "", existingSF: "", proposedSF: "", addedBy: (currentUser?.name || "").split(" ")[0] || FORM_TEAM[0] });
   const set = (k, v) => setForm(f => ({ ...f, [k]: v }));
 
   const submit = async () => {
@@ -843,7 +843,7 @@ export default function App({ projects: PROJECTS, scrapedAt }) {
               </div>}
             </div>
             {open&&(<div className="apex-card-body" style={{padding:"0 14px 14px",borderTop:`1px solid ${BORDER}`,paddingTop:12}}>
-              <CRMPanel key={p._leadId} leadId={p._leadId} onUpdate={handleCRMUpdate} leadAddress={p.address} leadScope={p.scope} />
+              <CRMPanel key={p._leadId} leadId={p._leadId} onUpdate={handleCRMUpdate} leadAddress={p.address} leadScope={p.scope} currentUser={currentUser} />
               <StreetView address={p.address} city={p.city} />
               <p style={{margin:"0 0 10px",fontSize:13,color:MUTED,lineHeight:1.45}}>{p.description}</p>
               <div style={{background:BG,borderRadius:6,padding:"10px 12px",marginBottom:10,border:`1px solid ${BORDER}`}}>
