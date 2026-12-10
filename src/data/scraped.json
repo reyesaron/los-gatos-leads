@@ -66,6 +66,39 @@
       "firstSeen": "2026-11-26T00:08:23.551Z"
     },
     {
+      "address": "306 Andrews Street",
+      "appNumber": "ULS-26-005",
+      "appType": "Urban Lot Split Application",
+      "description": "Consider a Request for Approval of an Urban Lot Split of One Lot into Two Lots on Property Zoned R-1D. APN 410-15-052. Statutorily Exempt from CEQA as a Ministerial Approval in Accordance with Public Resources Code Section 21080 (b)(1) (CEQA Statute) and CEQA Guidelines Section 15268. Application is only for Ministerial Approval of an Urban Lot Split Pursuant to Section 66411.7 of the CA Government Code.",
+      "overview": "Lot split — watch for future development.",
+      "existingSF": null,
+      "proposedSF": null,
+      "sfNote": "",
+      "dateFiled": "2026-12-04",
+      "status": "Pending",
+      "planner": "Ryan Safty",
+      "category": "Subdivision",
+      "scope": "Urban Lot Split (SB 9)",
+      "zoning": "R-1D",
+      "apn": "410-15-052",
+      "pageUrl": "https://www.losgatosca.gov/2216/Pending-Planning-Projects",
+      "docs": [
+        {
+          "name": "Project Description - 306 Andrews St (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48274/Project-Description---306-Andrews-St-PDF"
+        },
+        {
+          "name": "Project Plans - 306 Andrews St (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48275/Project-Plans---306-Andrews-St-PDF"
+        },
+        {
+          "name": "Property Pictures - 306 Andrews St (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48276/Property-Pictures---306-Andrews-St-PDF"
+        }
+      ],
+      "firstSeen": "2026-12-10T02:50:22.927Z"
+    },
+    {
       "address": "220 Belgatos Road",
       "appNumber": "S-25-012 through -024, Subdivision Application M-25-002, and General Plan Amendment Application GP-24-002",
       "appType": "Architecture and Site Applications",
@@ -2870,6 +2903,43 @@
         }
       ],
       "firstSeen": "2026-11-26T00:08:23.551Z"
+    },
+    {
+      "address": "100-150 Winchester Circle",
+      "appNumber": "CD-26-004",
+      "appType": "Conceptual Development Advisory Committee Application",
+      "description": "Consider a Request for Preliminary Review of a Proposal to Amend the Planned Development Ordinance to Allow Medical Office Use Including Ambulatory Uses on Property Zoned CM-PD. APNs 424-32-073, 424-32-075, and 424-32-077.",
+      "overview": "Residential addition/alteration project.",
+      "existingSF": null,
+      "proposedSF": null,
+      "sfNote": "",
+      "dateFiled": "2026-12-09",
+      "status": "Conceptual Development Advisory Committee - 1/13/2027",
+      "planner": "Erin Walters",
+      "category": "Addition",
+      "scope": "General",
+      "zoning": "CM-PD",
+      "apn": "",
+      "pageUrl": "https://www.losgatosca.gov/2393/W",
+      "docs": [
+        {
+          "name": "Ordinance 2130 - 14300-14350 Winchester Blvd (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48278/Ordinance-2130---14300-14350-Winchester-Blvd-PDF"
+        },
+        {
+          "name": "Project Description - 100 -150  Winchester Circle (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48279/Project-Description---100--150--Winchester-Circle-PDF"
+        },
+        {
+          "name": "Site Plan - 100 -150 Winchester Circle (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48280/Site-Plan---100--150-Winchester-Circle-PDF"
+        },
+        {
+          "name": "Traffic Study - 100 -150 Winchester Circle (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48281/Traffic-Study---100--150-Winchester-Circle-PDF"
+        }
+      ],
+      "firstSeen": "2026-12-10T02:50:22.927Z"
     }
   ],
   "scrapedLetters": [
@@ -2900,6 +2970,6 @@
     "Y",
     "Z"
   ],
-  "scrapedAt": "2026-12-09T10:59:38.732Z",
+  "scrapedAt": "2026-12-10T02:50:22.927Z",
   "errors": []
 }
