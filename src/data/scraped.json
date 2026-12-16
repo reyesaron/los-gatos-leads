@@ -2937,7 +2937,7 @@
       "address": "100-150 Winchester Circle",
       "appNumber": "CD-26-004",
       "appType": "Conceptual Development Advisory Committee Application",
-      "description": "Consider a Request for Preliminary Review of a Proposal to Amend the Planned Development Ordinance to Allow Medical Office Use Including Ambulatory Uses on Property Zoned CM-PD. APNs 424-32-073, 424-32-075, and 424-32-077.",
+      "description": "Consider a Request for Preliminary Review of a Proposal to Amend the Planned Development Ordinance to Allow Medical Office Use Including Ambulatory Uses on Property Zoned CM-PD. APNs 424-32-073, 424-32-075, and 424-32-998.",
       "overview": "Residential addition/alteration project.",
       "existingSF": null,
       "proposedSF": null,
@@ -2999,6 +2999,6 @@
     "Y",
     "Z"
   ],
-  "scrapedAt": "2026-12-16T15:15:42.407Z",
+  "scrapedAt": "2026-12-16T22:59:07.057Z",
   "errors": []
 }
