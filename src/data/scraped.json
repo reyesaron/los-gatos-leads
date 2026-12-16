@@ -1153,10 +1153,6 @@
           "url": "https://www.losgatosca.gov/DocumentCenter/View/47587/Data-Form---134-Hernandez-Ave-PDF"
         },
         {
-          "name": "Developmet Plan - 134 Hernandez Ave (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/47588/Developmet-Plan---134-Hernandez-Ave-PDF"
-        },
-        {
           "name": "Drainage Calculations - 134 Hernandez Ave (PDF)",
           "url": "https://www.losgatosca.gov/DocumentCenter/View/47589/Drainage-Calculations---134-Hernandez-Ave-PDF"
         },
@@ -1165,12 +1161,20 @@
           "url": "https://www.losgatosca.gov/DocumentCenter/View/47590/Geotech-Report---134-Hernandez-Ave-PDF"
         },
         {
+          "name": "Geotech Supplemental Recommendations 12-14-26 (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48324/Geotech-Supplemental-Recommendations-12-14-26-PDF"
+        },
+        {
           "name": "Photos and Image Board - 134 Hernandez Ave (PDF)",
           "url": "https://www.losgatosca.gov/DocumentCenter/View/47591/Photos-and-Image-Board---134-Hernandez-Ave-PDF"
         },
         {
-          "name": "Project Description and Justification Letter - 134 Hernandez Ave (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/47592/Project-Description-and-Justification-Letter---134-Hernandez-Ave-PDF"
+          "name": "Revised Development Plan - 134 Hernandez Ave (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/47588/Revised-Development-Plan---134-Hernandez-Ave-PDF"
+        },
+        {
+          "name": "Revised Project Description and Justification Letter - 134 Hernandez Ave (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/47592/Revised-Project-Description-and-Justification-Letter---134-Hernandez-Ave-PDF"
         }
       ],
       "firstSeen": "2026-11-26T00:08:23.551Z"
@@ -1409,6 +1413,31 @@
         }
       ],
       "firstSeen": "2026-11-26T00:08:23.551Z"
+    },
+    {
+      "address": "16153 Los Gatos-Almaden Road",
+      "appNumber": "",
+      "appType": "Two-Unit Housing Development TUD26-015",
+      "description": "Consider a Request for Approval for a Two-Unit Housing Development (Two New Units) on a Vacant Parcel Created Through a Previously Approved Urban Lot Split on Property Zoned R-1:8. APN 424-12-142. Statutorily Exempt from CEQA as a Ministerial Approval in Accordance with Public Resources Code Section 21080 (b)(1) (CEQA Statute) and CEQA Guidelines Section 15268. Application is only for Ministerial Approval of a Two-Unit Housing Development Pursuant to Section 65852.21 of the CA Government Code.",
+      "overview": "Custom home on vacant lot — ground-up build.",
+      "existingSF": null,
+      "proposedSF": null,
+      "sfNote": "",
+      "dateFiled": "2026-12-15",
+      "status": "This project requires ministerial approval, pursuant to State law, which means that there is no public noticing, public hearing, discretionary approval, or appeal rights. These application materials are for informational purposes only.",
+      "planner": "Maria Chavarin",
+      "category": "Subdivision",
+      "scope": "Custom Home (Vacant Lot)",
+      "zoning": "R-1:8",
+      "apn": "424-12-142",
+      "pageUrl": "https://www.losgatosca.gov/2378/L",
+      "docs": [
+        {
+          "name": "Development Plans, 12-15-26 (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48326/Development-Plans-12-15-26-PDF"
+        }
+      ],
+      "firstSeen": "2026-12-16T03:38:12.330Z"
     },
     {
       "address": "53 Los Gatos-Saratoga Road",
@@ -2970,6 +2999,6 @@
     "Y",
     "Z"
   ],
-  "scrapedAt": "2026-12-15T04:54:13.538Z",
+  "scrapedAt": "2026-12-16T03:38:12.330Z",
   "errors": []
 }
