@@ -457,12 +457,8 @@
           "url": "https://www.losgatosca.gov/DocumentCenter/View/43747/Project-Description---16080-Camino-Del-Cerro-PDF"
         },
         {
-          "name": "Response Letter to Consulting Architect - 16080 Camino Del Cerro (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/46212/Response-Letter-to-Consulting-Architect---16080-Camino-Del-Cerro-PDF"
-        },
-        {
-          "name": "Response Letter to Consulting Architect - 16080 Camino Del Cerro (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/48026/Response-Letter-to-Consulting-Architect---16080-Camino-Del-Cerro-PDF"
+          "name": "Response to Incomplete Letter - 16080 Camino Del Cerro (PDF)",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/46212/Response-to-Incomplete-Letter---16080-Camino-Del-Cerro-PDF"
         },
         {
           "name": "Revised Development Plans - 16080 Camino Del Cerro (PDF)",
@@ -2999,6 +2995,6 @@
     "Y",
     "Z"
   ],
-  "scrapedAt": "2026-12-17T14:59:40.954Z",
+  "scrapedAt": "2026-12-17T20:27:14.909Z",
   "errors": []
 }
