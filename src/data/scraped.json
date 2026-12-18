@@ -1535,31 +1535,6 @@
       "firstSeen": "2026-11-26T00:08:23.551Z"
     },
     {
-      "address": "16619 Marchmont Drive",
-      "appNumber": "",
-      "appType": "Two-Unit Housing Development TUD25-002",
-      "description": "Consider a request for Approval of a Two-Unit Housing Development on Property Zoned R-1:8. This Project is Exempt from the California Environmental Quality Act (CEQA) Pursuant to Senate Bill 9. APN 532-09-039.",
-      "overview": "Two new units under SB 9 — ministerial project.",
-      "existingSF": null,
-      "proposedSF": null,
-      "sfNote": "",
-      "dateFiled": "2025-02-27",
-      "status": "This project requires ministerial approval, pursuant to State law, which means that there is no public noticing, public hearing, discretionary approval, or appeal rights.  These application materials are for informational purposes only.",
-      "planner": "Maria Chavarin",
-      "category": "New Construction",
-      "scope": "Two-Unit Development (SB 9)",
-      "zoning": "R-1:8",
-      "apn": "532-09-039",
-      "pageUrl": "https://www.losgatosca.gov/2379/M",
-      "docs": [
-        {
-          "name": "Development Plans - 16619 Marchmont Drive (PDF)",
-          "url": "https://www.losgatosca.gov/DocumentCenter/View/45223/Development-Plans---16619-Marchmont-Drive-PDF"
-        }
-      ],
-      "firstSeen": "2026-11-26T00:08:23.551Z"
-    },
-    {
       "address": "42 Miles Avenue",
       "appNumber": "U-26-002",
       "appType": "Conditional Use Permit Application",
@@ -2995,6 +2970,6 @@
     "Y",
     "Z"
   ],
-  "scrapedAt": "2026-12-17T20:27:14.909Z",
+  "scrapedAt": "2026-12-18T04:59:42.145Z",
   "errors": []
 }
