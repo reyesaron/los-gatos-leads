@@ -213,7 +213,7 @@
       "proposedSF": null,
       "sfNote": "",
       "dateFiled": "2026-03-27",
-      "status": "Pending",
+      "status": "Development Review Committee - 1/5/2027",
       "planner": "Samina Merchant",
       "category": "Addition",
       "scope": "Accessory Structure",
@@ -221,6 +221,14 @@
       "apn": "529-22-036",
       "pageUrl": "https://www.losgatosca.gov/2370/B",
       "docs": [
+        {
+          "name": "Draft Conditions of Approval DRC - 01-05-27 -  350 Bella Vista Ave",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48363/Draft-Conditions-of-Approval-DRC---01-05-27----350-Bella-Vista-Ave"
+        },
+        {
+          "name": "Draft Findings - DRC - 01-05-27 - 350 Bella Vista Ave",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48364/Draft-Findings---DRC---01-05-27---350-Bella-Vista-Ave"
+        },
         {
           "name": "Justification Letter 08-11-26 (PDF)",
           "url": "https://www.losgatosca.gov/DocumentCenter/View/47141/Justification-Letter-08-11-26-PDF"
@@ -1515,7 +1523,7 @@
       "proposedSF": null,
       "sfNote": "",
       "dateFiled": "2026-10-22",
-      "status": "Pending",
+      "status": "Development Review Committee - 1/5/2027",
       "planner": "Samina Merchant",
       "category": "Subdivision",
       "scope": "Subdivision",
@@ -1524,12 +1532,28 @@
       "pageUrl": "https://www.losgatosca.gov/2379/M",
       "docs": [
         {
+          "name": "Draft Conditions of Approval DRC - 01-05-27 -  16689 Magneson Loop",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48361/Draft-Conditions-of-Approval-DRC---01-05-27----16689-Magneson-Loop"
+        },
+        {
+          "name": "Draft Findings - DRC - 01-05-27 - 16689 Magneson Loop",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48362/Draft-Findings---DRC---01-05-27---16689-Magneson-Loop"
+        },
+        {
           "name": "Plat Map - 16689 Magneson Loop",
           "url": "https://www.losgatosca.gov/DocumentCenter/View/47926/Plat-Map---16689-Magneson-Loop"
         },
         {
+          "name": "Plat Map - 16689 Magneson Loop - 12-9-2026",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48359/Plat-Map---16689-Magneson-Loop---12-9-2026"
+        },
+        {
           "name": "Topographic Map - 16689 Magneson Loop",
           "url": "https://www.losgatosca.gov/DocumentCenter/View/47927/Topographic-Map---16689-Magneson-Loop"
+        },
+        {
+          "name": "Town Surveyor Letter - 16689 Magneson Loop - 11-4-2026",
+          "url": "https://www.losgatosca.gov/DocumentCenter/View/48360/Town-Surveyor-Letter---16689-Magneson-Loop---11-4-2026"
         }
       ],
       "firstSeen": "2026-12-19T19:42:25.275Z"
@@ -2970,6 +2994,6 @@
     "Y",
     "Z"
   ],
-  "scrapedAt": "2026-12-25T00:01:22.682Z",
+  "scrapedAt": "2026-12-25T11:27:42.355Z",
   "errors": []
 }
